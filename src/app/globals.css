@@ -1,26 +1,39 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --font-heading: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --color-tst-primary: #673ab7;
+  --color-tst-primary-dark: #5e35b1;
+  --color-tst-primary-deep: #3b1e7a;
+  --color-tst-primary-light: #f3e8ff;
+  --color-tst-primary-border: #d1c4e9;
+  --color-tst-secondary: #ffbf00;
+  --color-tst-secondary-dark: #ffa000;
+  --color-tst-secondary-light: #fffbeb;
+  --color-tst-green: #059669;
+  --color-tst-green-dark: #047857;
+  --color-tst-green-light: #ecfdf5;
+  --color-tst-bg: #f5f5f5;
+  --color-tst-paper: #ffffff;
+  --color-tst-text: #333333;
+  --color-tst-text-secondary: #666666;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  color: #333333;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
